@@ -1,0 +1,114 @@
+/* Stili i faqes së misionit */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  margin: 1rem auto;
+  max-width: 50rem;
+  padding: 0 1rem;
+  background: #f3f6fb;
+  color: #1f2a44;
+  line-height: 1.5;
+}
+
+/* linku "kalo te përmbajtja" duket vetëm kur merr fokus */
+.skip {
+  position: absolute;
+  left: -999px;
+}
+.skip:focus {
+  left: 1rem;
+  top: 1rem;
+  background: #fff;
+  padding: 0.4rem 0.8rem;
+}
+
+header {
+  border-bottom: 2px solid #0f6b5c;
+  margin-bottom: 1rem;
+}
+
+h1 {
+  color: #0b1630;
+  margin: 0.5rem 0 1rem;
+}
+
+/* formulari */
+input[type="text"],
+input[type="email"],
+input[type="number"] {
+  padding: 0.5rem;
+  border: 1px solid #b8c2d6;
+  border-radius: 4px;
+  margin-top: 0.2rem;
+}
+
+input[type="text"],
+input[type="email"] {
+  width: 10rem;
+}
+
+input[type="number"] {
+  width: 3.5rem;
+}
+
+input:user-invalid {
+  border-color: #b3261e;
+}
+
+fieldset {
+  border: 1px solid #b8c2d6;
+  margin: 1rem 0;
+  padding: 0.3rem 1rem;
+}
+
+legend {
+  padding: 0 0.3rem;
+}
+
+button {
+  background: #0f6b5c;
+  color: #fff;
+  border: 0;
+  border-radius: 4px;
+  padding: 0.6rem 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0b5246;
+}
+
+:focus-visible {
+  outline: 3px solid #f2b705;
+  outline-offset: 2px;
+}
+
+/* tabela */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+}
+
+caption {
+  padding: 0.4rem;
+}
+
+th,
+td {
+  border: 1px solid #b8c2d6;
+  padding: 0.6rem;
+  text-align: left;
+}
+
+footer {
+  margin-top: 2rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid #b8c2d6;
+  font-size: 0.85rem;
+  color: #52607a;
+}

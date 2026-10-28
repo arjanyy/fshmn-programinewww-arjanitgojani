@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="sq">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Formulari i misionit sekret</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Kalo te përmbajtja</a>
+    <header>
+      <h1>Regjistro misionin</h1>
+    </header>
+    <main id="main">
+      <p>Demonstrim lokal: përdor vetëm të dhëna të sajuara. Nuk kryhet regjistrim real.</p>
+
+      <!-- GET: vlerat dalin në URL te pranuar.html -->
+      <form action="pranuar.html" method="get">
+        <p>
+          <label for="pseudonimi">Pseudonimi (3–20 karaktere)</label><br />
+          <input type="text" id="pseudonimi" name="pseudonimi" required minlength="3" maxlength="20" />
+        </p>
+
+        <p>
+          <label for="email">Email i sajuar</label><br />
+          <input type="email" id="email" name="email" placeholder="student@example.org" required />
+        </p>
+
+        <p>
+          <label for="persona">Persona (1–5)</label><br />
+          <input type="number" id="persona" name="persona" min="1" max="5" required />
+        </p>
+
+        <fieldset>
+          <legend>Kategoria</legend>
+          <p>
+            <input type="radio" id="art" name="kategoria" value="art" required />
+            <label for="art">Art</label>
+          </p>
+          <p>
+            <input type="radio" id="shkence" name="kategoria" value="shkence" required />
+            <label for="shkence">Shkencë</label>
+          </p>
+        </fieldset>
+
+        <p>
+          <input type="checkbox" id="rregullat" name="rregullat" value="po" required />
+          <label for="rregullat">I pranoj rregullat e demonstrimit</label>
+        </p>
+
+        <button type="submit">Kontrollo formularin</button>
+      </form>
+
+      <table>
+        <caption>Oraret e misioneve</caption>
+        <thead>
+          <tr>
+            <th scope="col">Ora</th>
+            <th scope="col">Misioni</th>
+            <th scope="col">Vendi</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">10:00</th>
+            <td>Gjej shenjën</td>
+            <td>Oborri</td>
+          </tr>
+          <tr>
+            <th scope="row">12:00</th>
+            <td>Lexo hartën</td>
+            <td>Biblioteka</td>
+          </tr>
+          <tr>
+            <th scope="row">14:00</th>
+            <td>Zbulo objektin</td>
+            <td>Laboratori</td>
+          </tr>
+        </tbody>
+      </table>
+    </main>
+    <footer>Shembull mësimor · Të dhëna të sajuara · Vetëm front end</footer>
+  </body>
+</html>
