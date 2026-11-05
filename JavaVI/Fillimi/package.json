@@ -1,0 +1,6 @@
+{
+  "name": "fillimi-java-vi",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test" }
+}

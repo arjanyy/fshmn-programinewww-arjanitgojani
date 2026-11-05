@@ -1,0 +1,39 @@
+/* Shkruaj stilin tënd. */
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: system-ui, sans-serif;
+  margin: 1rem;
+}
+
+.skip {
+  position: absolute;
+  left: -999px;
+}
+.skip:focus {
+  left: 1rem;
+  top: 1rem;
+}
+form {
+  display: grid;
+  gap: 0.75rem;
+  max-width: 24rem;
+}
+label {
+  display: grid;
+  gap: 0.25rem;
+}
+input,
+button {
+  font: inherit;
+  padding: 0.5rem;
+}
+#rezultati {
+  max-width: 24rem;
+  padding: 0.75rem;
+  border-left: 4px solid transparent;
+}
+#rezultati.ok { background: #e6f4ea; border-color: #1e7e34; }
+#rezultati.tejkalim { background: #fff4e5; border-color: #b26a00; }
+#rezultati.gabim { background: #fdecea; border-color: #b00020; }
