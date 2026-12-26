@@ -5,7 +5,7 @@
 - Një faqe me menu fleksibile (Flexbox) dhe gjashtë karta aktivitetesh.
 - Kartat vendosen me Grid: 1 kolonë nën 600 px, 2 kolona nga 600 deri në 899 px, 3 kolona nga 900 px.
 - Çdo kartë ka imazh, titull, kategori, orar dhe lidhje "Shiko detajet".
-- Imazhet janë SVG lokale në `assets/` dhe kanë `width: 100%; height: auto`, pra shkallëzohen me kartën.
+- Imazhet janë SVG lokale në dosjen `JavaIV/` dhe kanë `width: 100%; height: auto`, pra shkallëzohen me kartën.
 - Asnjë tekst nuk ka lartësi fikse. Titujt e gjatë thyhen me `overflow-wrap: anywhere`.
 - Menuja përdor lidhje `<a>` të vërteta, ka fokus të dukshëm dhe lidhjen "Kalo te përmbajtja".
 
